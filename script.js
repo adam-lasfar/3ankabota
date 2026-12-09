@@ -10,14 +10,14 @@ const WHATSAPP_NUMBER = "212771975925";
 // PRODUCT DATABASE
 const products = [
   // 8 T-SHIRTS
-  {id:1,name:"Pink gilet tendance",category:"Clothes",price:120,tag:"BEST SELLER",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNc2nCfLuILdxvMDIXhYpm5dt_N8fHW_9qrHITSlL-UXyRwRNPTK1966si&s=10"},
-  {id:2,name:"sokuna hoodi",category:"Clothes",price:110,tag:"NEW",image:"https://i.pinimg.com/736x/fe/5f/1e/fe5f1eaea6b6183643f4346ab85d8fe2.jpg"},
-  {id:3,name:"cabbage coat",category:"Clothes",price:130,tag:"POPULAR",image:"https://dolap.dsmcdn.com/dlp-261012-2/product/org/giyim/kaban/s-36-zara_3c3144b2-82e0-45e4-90ed-371190a76388.jpg"},
-  {id:4,name:"sexy pero",category:"Clothes",price:150,tag:"TRENDING",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUcgk_JFy8cXt6HSkve0n6dfbJSBywP7rjdvSIUIqQ_qXc1nqN1WCIKQY&s=10"},
-  {id:5,name:"spider t-shirt",category:"Clothes",price:140,tag:"NEW DROP",image:"https://m.media-amazon.com/images/I/514VTldkKSL._AC_UY1000_.jpg"},
-  {id:6,name:"Classic jacket",category:"Clothes",price:100,tag:"CLASSIC",image:"https://img4.dhresource.com/webp/m/0x0/f3/albu/bw/o/10/e6d25a41-54d2-4f3f-8e29-3d233611dac0.jpg"},
-  {id:7,name:"black sakura t-shirt",category:"Clothes",price:145,tag:"HOT",image:"https://img.kwcdn.com/product/open/464e3fba8ec747a4988c64edcd5014b4-goods.jpeg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp"},
-  {id:8,name:"yami t-shirt",category:"Clothes",price:115,tag:"CLASSIC",image:"https://realitees.in/cdn/shop/files/YamiSukehiro_SurpassYourLimitsTeeb.jpg?v=1766336515&width=1946"},
+  {id:1,name:"Pink gilet tendance",category:"tshirts",price:120,tag:"BEST SELLER",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNc2nCfLuILdxvMDIXhYpm5dt_N8fHW_9qrHITSlL-UXyRwRNPTK1966si&s=10"},
+  {id:2,name:"sokuna hoodi",category:"tshirts",price:110,tag:"NEW",image:"https://i.pinimg.com/736x/fe/5f/1e/fe5f1eaea6b6183643f4346ab85d8fe2.jpg"},
+  {id:3,name:"cabbage coat",category:"tshirts",price:130,tag:"POPULAR",image:"https://dolap.dsmcdn.com/dlp-261012-2/product/org/giyim/kaban/s-36-zara_3c3144b2-82e0-45e4-90ed-371190a76388.jpg"},
+  {id:4,name:"sexy pero",category:"tshirts",price:150,tag:"TRENDING",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUcgk_JFy8cXt6HSkve0n6dfbJSBywP7rjdvSIUIqQ_qXc1nqN1WCIKQY&s=10"},
+  {id:5,name:"spider t-shirt",category:"tshirts",price:140,tag:"NEW DROP",image:"https://m.media-amazon.com/images/I/514VTldkKSL._AC_UY1000_.jpg"},
+  {id:6,name:"Classic jacket",category:"tshirts",price:100,tag:"CLASSIC",image:"https://img4.dhresource.com/webp/m/0x0/f3/albu/bw/o/10/e6d25a41-54d2-4f3f-8e29-3d233611dac0.jpg"},
+  {id:7,name:"black sakura t-shirt",category:"tshirts",price:145,tag:"HOT",image:"https://img.kwcdn.com/product/open/464e3fba8ec747a4988c64edcd5014b4-goods.jpeg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp"},
+  {id:8,name:"yami t-shirt",category:"tshirts",price:115,tag:"CLASSIC",image:"https://realitees.in/cdn/shop/files/YamiSukehiro_SurpassYourLimitsTeeb.jpg?v=1766336515&width=1946"},
   
   // 5 SHOES
   {id:11,name:"black heel",category:"shoes",price:290,tag:"BEST SELLER",image:"https://i.pinimg.com/736x/35/9f/82/359f826148806a6b57914d1c39e877cc.jpg"},

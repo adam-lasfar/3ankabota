@@ -2,275 +2,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090609">
-  <title>KHADIJA L3ANKABOTA | Fashion Store</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Manager</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="intro" id="intro">
-    <div class="intro-spider">🕷</div>
-    <h1>KHADIJA <span>L3ANKABOTA</span></h1>
-    <div class="intro-line"></div>
-    <p>FASHION IS YOUR WEB</p>
-  </div>
+    <div class="container">
+        <h1>Student Manager</h1>
+        <p>Manage your students easily</p>
 
-  <div class="web web-one"></div>
-  <div class="web web-two"></div>
-  <div class="spider" aria-hidden="true">🕷</div>
-  <div class="cursor-glow"></div>
+        <div class="form">
+            <input type="text" id="studentName" placeholder="Student name">
+            <input type="number" id="studentGrade" placeholder="Grade (0-20)">
+            <button id="addBtn">Add Student</button>
+        </div>
 
-  <header class="navbar">
-    <a href="#home" class="logo">
-      <span class="logo-icon">🕷</span>
-      <span>KHADIJA <b>L3ANKABOTA</b></span>
-    </a>
+        <input type="text" id="searchInput" placeholder="Search student...">
 
-    <nav id="navLinks">
-      <a href="#home">Home</a>
-      <a href="#tshirts">T-Shirts</a>
-      <a href="#shoes">Shoes</a>
-      <a href="#dresses">Dresses</a>
-      <a href="#pants">Pants</a>
-      <a href="#about">About</a>
-    </nav>
+        <div class="statistics">
+            <div class="stat">
+                <h3 id="totalStudents">0</h3>
+                <p>Total Students</p>
+            </div>
 
-    <div class="nav-actions">
-      <button id="searchToggle" aria-label="Search">⌕</button>
-      <button id="cartToggle" aria-label="Shopping cart">
-        ♡ <span id="cartCount">0</span>
-      </button>
-      <button id="menuToggle" class="menu-toggle">☰</button>
+            <div class="stat">
+                <h3 id="averageGrade">0</h3>
+                <p>Average Grade</p>
+            </div>
+
+            <div class="stat">
+                <h3 id="successCount">0</h3>
+                <p>Successful Students</p>
+            </div>
+        </div>
+
+        <h2>Students List</h2>
+        <div id="studentsList"></div>
+
+        <button id="successBtn">Show Successful Students</button>
+        <button id="allBtn">Show All Students</button>
     </div>
-  </header>
 
-  <div class="search-panel" id="searchPanel">
-    <input type="search" id="searchInput"
-      placeholder="Search your favorite fashion...">
-  </div>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <span class="eyebrow">✦ NEW COLLECTION 2026 ✦</span>
-        <h1>BE YOUR<br><span>OWN STYLE.</span></h1>
-        <p>
-          Discover your perfect look. Fashion, elegance and confidence
-          in every detail.
-        </p>
-        <div class="hero-buttons">
-          <a href="#tshirts" class="btn btn-primary">SHOP NOW ↗</a>
-          <a href="#about" class="btn btn-outline">OUR STORY</a>
-        </div>
-        <div class="hero-note">WOMEN'S FASHION · MOROCCO · NEW DROPS</div>
-      </div>
-
-      <div class="hero-art">
-        <div class="hero-circle"></div>
-        <div class="hero-image-wrap">
-          <img
-            src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85"
-            alt="Women's fashion collection">
-        </div>
-        <div class="hero-tag">
-          <span>THE PINK EDITION</span>
-          <strong>YOUR STYLE</strong>
-          <b>YOUR RULES.</b>
-        </div>
-        <div class="hero-decoration">L3ANKABOTA ✦</div>
-      </div>
-
-      <div class="hero-scroll">SCROLL TO DISCOVER ↓</div>
-    </section>
-
-    <section class="benefits">
-      <div>✦ PREMIUM STYLE</div>
-      <div>♡ WOMEN'S COLLECTION</div>
-      <div>✦ DELIVERY IN MOROCCO</div>
-      <div>🕷 FASHION WITH ATTITUDE</div>
-    </section>
-
-    <section class="section" id="about">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">THE BRAND</span>
-          <h2>MORE THAN <span>FASHION.</span></h2>
-        </div>
-        <p>Style is the way you tell your story.</p>
-      </div>
-
-      <div class="about-grid">
-        <div class="about-image">
-          <img
-            src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85"
-            alt="Fashion lifestyle">
-        </div>
-        <div class="about-content">
-          <span class="eyebrow">WELCOME TO KHADIJA L3ANKABOTA</span>
-          <h2>CONFIDENCE<br>LOOKS GOOD<br><span>ON YOU.</span></h2>
-          <p>
-            A fashion destination for women who love expressing
-            themselves. Discover T-shirts, shoes, dresses and pants
-            designed to complete your everyday look.
-          </p>
-          <a href="#tshirts" class="btn btn-primary">EXPLORE COLLECTION ↗</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section shop-section" id="shop">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">FIND YOUR PERFECT LOOK</span>
-          <h2>OUR COLLECTIONS</h2>
-        </div>
-        <span class="product-total">25 PRODUCTS</span>
-      </div>
-
-      <div class="shop-toolbar">
-        <div class="filters">
-          <button class="filter-btn active" data-filter="all">ALL</button>
-          <button class="filter-btn" data-filter="tshirts">T-SHIRTS</button>
-          <button class="filter-btn" data-filter="shoes">SHOES</button>
-          <button class="filter-btn" data-filter="dresses">DRESSES</button>
-          <button class="filter-btn" data-filter="pants">PANTS</button>
-        </div>
-        <select id="sortSelect" aria-label="Sort products">
-          <option value="default">Featured</option>
-          <option value="low">Price: Low to High</option>
-          <option value="high">Price: High to Low</option>
-        </select>
-      </div>
-    </section>
-
-    <section class="section category-section" id="tshirts">
-      <div class="category-heading">
-        <div>
-          <span class="eyebrow">01 / EVERYDAY STYLE</span>
-          <h2>Random <span>Clothes</span></h2>
-          <p>10 unique pieces to express your personality.</p>
-        </div>
-        <span class="product-total">10 ITEMS</span>
-      </div>
-      <div class="products-grid" id="tshirtsGrid"></div>
-    </section>
-
-    <section class="section category-section" id="shoes">
-      <div class="category-heading">
-        <div>
-          <span class="eyebrow">02 / STEP WITH CONFIDENCE</span>
-          <h2>SHOES <span>COLLECTION</span></h2>
-          <p>Complete your look from the ground up.</p>
-        </div>
-        <span class="product-total">05 ITEMS</span>
-      </div>
-      <div class="products-grid" id="shoesGrid"></div>
-    </section>
-
-    <section class="promo">
-      <div>
-        <span class="eyebrow">THE PINK COLLECTION</span>
-        <h2>DON'T FOLLOW.<br><span>CREATE YOUR STYLE.</span></h2>
-        <p>Wear what makes you feel beautiful.</p>
-        <a href="#dresses" class="btn btn-primary">DISCOVER NOW ↗</a>
-      </div>
-      <div class="promo-symbol">🕷</div>
-    </section>
-
-    <section class="section category-section" id="dresses">
-      <div class="category-heading">
-        <div>
-          <span class="eyebrow">03 / ELEGANCE REDEFINED</span>
-          <h2>DRESSES <span>COLLECTION</span></h2>
-          <p>Elegant looks for every special moment.</p>
-        </div>
-        <span class="product-total">05 ITEMS</span>
-      </div>
-      <div class="products-grid" id="dressesGrid"></div>
-    </section>
-
-    <section class="section category-section" id="pants">
-      <div class="category-heading">
-        <div>
-          <span class="eyebrow">04 / PERFECT FIT</span>
-          <h2>PANTS <span>COLLECTION</span></h2>
-          <p>Comfort meets modern fashion.</p>
-        </div>
-        <span class="product-total">05 ITEMS</span>
-      </div>
-      <div class="products-grid" id="pantsGrid"></div>
-    </section>
-
-    <section class="newsletter">
-      <span class="eyebrow">JOIN OUR WORLD</span>
-      <h2>STAY IN THE <span>WEB.</span></h2>
-      <p>Follow our latest collections and new arrivals.</p>
-      <a href="https://wa.me/212771975925" target="_blank"
-         class="btn btn-primary">CONTACT US ON WHATSAPP ↗</a>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div>
-        <span class="eyebrow">NEED HELP?</span>
-        <h2>LET'S TALK <span>FASHION.</span></h2>
-        <p>Questions about sizes, prices or delivery? Contact us directly.</p>
-      </div>
-      <a class="whatsapp-contact" href="https://wa.me/212771975925"
-         target="_blank">
-        <span>☏</span>
-        <div>
-          <strong>ORDER ON WHATSAPP</strong>
-          <small>Fast and easy ordering</small>
-        </div>
-        <b>↗</b>
-      </a>
-    </section>
-  </main>
-
-  <footer>
-    <a href="#home" class="footer-logo">🕷 KHADIJA <span>L3ANKABOTA</span></a>
-    <p>FASHION IS YOUR WEB. © 2026 ALL RIGHTS RESERVED.</p>
-    <a href="#home">BACK TO TOP ↑</a>
-  </footer>
-
-  <!-- Shopping cart -->
-  <div class="overlay" id="overlay"></div>
-  <aside class="cart-panel" id="cartPanel">
-    <div class="cart-header">
-      <h2>YOUR BAG <span>♡</span></h2>
-      <button id="closeCart">✕</button>
-    </div>
-    <div id="cartItems" class="cart-items"></div>
-    <div class="cart-footer">
-      <div class="cart-total">
-        <span>TOTAL</span>
-        <strong id="cartTotal">0 DH</strong>
-      </div>
-      <button class="btn btn-primary checkout-btn" id="checkoutBtn">
-        ORDER ON WHATSAPP ↗
-      </button>
-      <p>Delivery details will be confirmed on WhatsApp.</p>
-    </div>
-  </aside>
-
-  <!-- Product details -->
-  <div class="modal-overlay" id="productModal">
-    <div class="product-modal">
-      <button class="modal-close" id="closeModal">✕</button>
-      <div id="modalContent"></div>
-    </div>
-  </div>
-
-  <div class="toast" id="toast"></div>
-
-  <a class="floating-whatsapp" href="https://wa.me/212771975925"
-     target="_blank" aria-label="WhatsApp">☏</a>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
